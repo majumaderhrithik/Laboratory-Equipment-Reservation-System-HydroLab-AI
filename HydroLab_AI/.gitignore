@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+glm_upgrade_backup_*/
+glm_retry_backup_*/

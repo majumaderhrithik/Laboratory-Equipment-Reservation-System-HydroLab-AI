@@ -1,0 +1,2 @@
+# Runtime: Python 3.10+ standard library only.
+# Optional screenshot regeneration: playwright (with a Chromium browser installed).

@@ -1,0 +1,10 @@
+[
+{"code":"HL-01","name":"Open-channel flume A","category":"Open-channel hydraulics","location":"Demo Bay A","limit":4,"opens":8,"closes":18,"aliases":["flume a","open channel flume a","open-channel flume a"],"status":"available"},
+{"code":"HL-02","name":"Open-channel flume B","category":"Open-channel hydraulics","location":"Demo Bay B","limit":4,"opens":8,"closes":18,"aliases":["flume b","open channel flume b","open-channel flume b"],"status":"available"},
+{"code":"HL-03","name":"Sediment transport flume","category":"Sediment transport","location":"Demo Bay C","limit":3,"opens":9,"closes":17,"aliases":["sediment flume","sediment transport flume"],"status":"available"},
+{"code":"HL-04","name":"Acoustic Doppler velocimeter A","category":"Point velocity measurement","location":"Demo Instrument Room","limit":2,"opens":9,"closes":17,"aliases":["adv a","velocimeter a","acoustic doppler velocimeter a"],"status":"available"},
+{"code":"HL-05","name":"Acoustic Doppler velocimeter B","category":"Point velocity measurement","location":"Demo Instrument Room","limit":2,"opens":9,"closes":17,"aliases":["adv b","velocimeter b","acoustic doppler velocimeter b"],"status":"available"},
+{"code":"HL-06","name":"Hydraulic bench","category":"Flow measurement","location":"Demo Bay D","limit":3,"opens":8,"closes":18,"aliases":["hydraulic bench","bench"],"status":"available"},
+{"code":"HL-07","name":"Recirculating pipe-flow rig","category":"Pipe hydraulics","location":"Demo Bay E","limit":3,"opens":9,"closes":17,"aliases":["pipe flow rig","pipe-flow rig","recirculating pipe-flow rig"],"status":"maintenance"},
+{"code":"HL-08","name":"Water-level sensor kit","category":"Water-level measurement","location":"Demo Instrument Room","limit":2,"opens":9,"closes":17,"aliases":["water level sensor kit","water-level sensor kit","sensor kit"],"status":"available"}
+]
