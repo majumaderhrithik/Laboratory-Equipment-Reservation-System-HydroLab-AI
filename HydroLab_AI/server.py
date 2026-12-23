@@ -1,4 +1,4 @@
-"""Start with python server.py. No third-party runtime packages."""
+﻿"""Start with python server.py. No third-party runtime packages."""
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from urllib.parse import urlparse,parse_qs
 from pathlib import Path
@@ -7,7 +7,7 @@ from services import Lab,RuleError
 from db import Database
 from agent import Agent
 ROOT=Path(__file__).resolve().parent
-def make_server(lab,port=8000):
+def make_server(lab,port=8000,host='127.0.0.1'):
     agent=Agent(lab)
     class Handler(BaseHTTPRequestHandler):
         def response(self,status,data,mime='application/json; charset=utf-8'):
@@ -39,11 +39,12 @@ def make_server(lab,port=8000):
             if path not in assets: self.response(404,{'ok':False,'error':'Not found'});return
             filename,mime=assets[path];self.response(200,(ROOT/'static'/filename).read_bytes(),mime+'; charset=utf-8')
         def do_POST(self): self.handle_api('POST')
-    return ThreadingHTTPServer(('127.0.0.1',port),Handler)
+    return ThreadingHTTPServer((host,port),Handler)
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8000);p.add_argument('--db');a=p.parse_args()
     lab=Lab(Database(a.db));server=make_server(lab,a.port)
-    print(f'HydroLab AI — http://127.0.0.1:{server.server_port} | demo data only',flush=True)
+    print(f'HydroLab AI â€” http://127.0.0.1:{server.server_port} | demo data only',flush=True)
     try: server.serve_forever()
     except KeyboardInterrupt: print('Stopped.')
     finally: server.server_close()
+
